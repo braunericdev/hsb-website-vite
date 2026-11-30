@@ -8,6 +8,10 @@ import '@fontsource/roboto/latin-800.css';
 import '@fortawesome/fontawesome-free/css/all.min.css';
 import './src/style.css';
 import { normalizePath, normalizeHref, getDienstleistungFromPath } from './src/lib/nav.js';
+import { setupConsent, marketingErlaubt } from './src/lib/consent.js';
+
+// Als Erstes: Cookie-Einwilligung. Lädt Google-Tags erst nach Zustimmung (src/lib/consent.js).
+setupConsent();
 
 // Google-Ads-Conversion-Labels pro Dienstleistung (Konto: Braun Hausmeisterservice, AW-17931737581).
 // Feuert beim Klick auf "Absenden", unabhängig vom n8n-Webhook/Redirect - siehe submitFormAjax().
@@ -150,8 +154,10 @@ const submitFormAjax = (form, buildRedirectUrl, beforeSend, getConversionLabel) 
 
         // Conversion feuert sofort beim Absenden-Klick, nicht erst beim Laden der Danke-Seite -
         // sonst geht sie verloren, wenn Redirect/Webhook aus irgendeinem Grund nicht durchkommen.
+        // Nur mit Marketing-Einwilligung (wie bisher unter Cookiebot: ohne Zustimmung war gtag.js
+        // blockiert, das Event kam nie bei Google an).
         const conversionLabel = getConversionLabel ? getConversionLabel() : undefined;
-        if (conversionLabel) {
+        if (conversionLabel && marketingErlaubt()) {
             gtag('event', 'conversion', { send_to: conversionLabel });
         }
 

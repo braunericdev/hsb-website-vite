@@ -89,3 +89,33 @@
 .reviews-marquee {
   animation: reviews-marquee var(--marquee-duration, 60s) linear infinite;
 }
+
+/* Cookie-Banner (vanilla-cookieconsent, src/lib/consent.js) in den Markenfarben.
+   "Alle akzeptieren" und "Nur notwendige" sind bewusst gleich gestaltet (gleichwertige Wahl). */
+html #cc-main {
+  --cc-font-family: 'Roboto', 'Roboto Fallback', Arial, sans-serif;
+  --cc-modal-border-radius: 0.75rem;
+  --cc-btn-border-radius: 0.5rem;
+  --cc-primary-color: #111827;
+  --cc-secondary-color: #4b5563;
+  --cc-link-color: #8B4513;
+  --cc-btn-primary-bg: #8B4513;
+  --cc-btn-primary-border-color: #8B4513;
+  --cc-btn-primary-color: #ffffff;
+  --cc-btn-primary-hover-bg: #6f370f;
+  --cc-btn-primary-hover-border-color: #6f370f;
+  --cc-btn-secondary-bg: #f3f4f6;
+  --cc-btn-secondary-border-color: #e5e7eb;
+  --cc-btn-secondary-color: #111827;
+  --cc-btn-secondary-hover-bg: #e5e7eb;
+  --cc-btn-secondary-hover-border-color: #d1d5db;
+  --cc-toggle-on-bg: #8B4513;
+}
+
+/* Handy: "Alle akzeptieren" und "Nur notwendige" nebeneinander statt untereinander - Banner
+   bleibt flach und verdeckt weniger vom Seiteninhalt. (!important nötig: die Bibliothek setzt ihr
+   mobiles Layout selbst mit !important.) */
+@media (max-width: 640px) {
+  html #cc-main .cm--bar .cm__btn-group:first-child { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 0.5rem !important; }
+  html #cc-main .cm--bar .cm__btn-group:first-child .cm__btn { margin: 0 !important; }
+}
