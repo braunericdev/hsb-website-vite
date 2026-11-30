@@ -1,3 +1,10 @@
+// Roboto selbst gehostet (statt Google Fonts): spart die Kette HTML > CSS > Google-CSS > Font und
+// die Verbindung zu Google-Servern. Nur der latin-Zeichensatz (enthält Umlaute, ß, €, Gedankenstrich).
+import '@fontsource/roboto/latin-400.css';
+import '@fontsource/roboto/latin-500.css';
+import '@fontsource/roboto/latin-700.css';
+import '@fontsource/roboto/latin-800.css';
+// Im Build auf die tatsächlich genutzten Icons reduziert (vite-plugins/fontawesome-subset.js)
 import '@fortawesome/fontawesome-free/css/all.min.css';
 import './src/style.css';
 import { normalizePath, normalizeHref, getDienstleistungFromPath } from './src/lib/nav.js';

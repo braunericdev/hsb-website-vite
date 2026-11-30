@@ -2,9 +2,11 @@ import { defineConfig } from 'vite'
 import tailwindcss from '@tailwindcss/vite'
 import injectHTML from 'vite-plugin-html-inject'
 import { resolve } from 'path'
+import fontAwesomeSubset from './vite-plugins/fontawesome-subset.js'
 
 export default defineConfig({
   plugins: [
+    fontAwesomeSubset(),
     tailwindcss(),
     injectHTML(),
   ],

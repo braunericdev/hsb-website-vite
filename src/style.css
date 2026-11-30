@@ -1,5 +1,27 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&display=swap');
 @import "tailwindcss";
+
+/* Roboto wird in main.js selbst gehostet eingebunden (@fontsource/roboto). Bis die Schrift geladen
+   ist, steht Arial da - mit an Roboto angeglichenen Maßen, damit Zeilen nicht umbrechen und
+   nichts verrutscht, sobald Roboto übernimmt (Layout-Shift/CLS). */
+@font-face {
+  font-family: 'Roboto Fallback';
+  src: local('Arial');
+  font-weight: 400;
+  ascent-override: 92.49%;
+  descent-override: 24.34%;
+  line-gap-override: 0%;
+  size-adjust: 100.3%;
+}
+
+@font-face {
+  font-family: 'Roboto Fallback';
+  src: local('Arial Bold'), local('Arial-BoldMT');
+  font-weight: 500 900;
+  ascent-override: 92.49%;
+  descent-override: 24.34%;
+  line-gap-override: 0%;
+  size-adjust: 100.3%;
+}
 
 @theme {
   /* Hier kannst du deine Markenfarben definieren */
@@ -10,7 +32,7 @@
 @layer base {
   body {
     @apply bg-white text-gray-900 antialiased;
-    font-family: 'Roboto', Arial, sans-serif;
+    font-family: 'Roboto', 'Roboto Fallback', Arial, sans-serif;
   }
 }
 
