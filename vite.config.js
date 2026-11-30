@@ -2,9 +2,11 @@ import { defineConfig } from 'vite'
 import tailwindcss from '@tailwindcss/vite'
 import injectHTML from 'vite-plugin-html-inject'
 import { resolve } from 'path'
+import fontAwesomeSubset from './vite-plugins/fontawesome-subset.js'
 
 export default defineConfig({
   plugins: [
+    fontAwesomeSubset(),
     tailwindcss(),
     injectHTML(),
   ],
@@ -38,6 +40,7 @@ export default defineConfig({
         lpPraxisreinigung: resolve(__dirname, 'lp/praxisreinigung/index.html'),
         lpTreppenhausreinigung: resolve(__dirname, 'lp/treppenhausreinigung/index.html'),
         lpBauendreinigung: resolve(__dirname, 'lp/bauendreinigung/index.html'),
+        lpGlasreinigung: resolve(__dirname, 'lp/glasreinigung/index.html'),
 
         // Rechtliches & Sonstiges
         impressum: resolve(__dirname, 'impressum/index.html'),

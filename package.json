@@ -16,12 +16,15 @@
     "@tailwindcss/vite": "^4.1.18",
     "autoprefixer": "^10.4.24",
     "postcss": "^8.5.6",
+    "subset-font": "2.9.0",
     "tailwindcss": "^4.1.18",
     "vite": "^7.3.1",
     "vite-plugin-html-inject": "^1.1.2",
     "vitest": "^3.2.4"
   },
   "dependencies": {
-    "@fortawesome/fontawesome-free": "^7.2.0"
+    "@fontsource/roboto": "^5.3.0",
+    "@fortawesome/fontawesome-free": "^7.2.0",
+    "vanilla-cookieconsent": "3.1.0"
   }
 }

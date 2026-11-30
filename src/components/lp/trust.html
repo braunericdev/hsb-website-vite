@@ -7,9 +7,11 @@
             <span class="text-gray-300 whitespace-nowrap"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
             <span data-avg-fill class="absolute inset-y-0 left-0 overflow-hidden whitespace-nowrap text-yellow-400" style="width:0%"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
         </span>
-        <span><span data-avg-number>–</span> / 5,0</span>
+        <span><span data-avg-number class="inline-block min-w-[1.6em] text-right">–</span> / 5,0</span>
     </li>
     <li class="flex items-center gap-2"><i class="fas fa-check text-green-600"></i> Festpreis</li>
     <li class="flex items-center gap-2"><i class="fas fa-check text-green-600"></i> Antwort innerhalb von 24&nbsp;h</li>
     <li class="flex items-center gap-2"><i class="fas fa-check text-green-600"></i> Eric &amp; Dennis persönlich</li>
+    <!-- Nur auf der Glasreinigungs-LP sichtbar (per CSS über data-zielgruppe, kein JS, kein Springen) -->
+    <li class="hidden [body[data-zielgruppe=glas]_&]:flex items-center gap-2"><i class="fas fa-check text-green-600"></i> Geschult für Arbeiten in der Höhe</li>
 </ul>

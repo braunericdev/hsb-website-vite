@@ -1,0 +1,14 @@
+    <!-- Google Consent Mode v2: alles "denied", bis der Besucher im Cookie-Banner zustimmt.
+         gtag.js selbst wird erst nach Einwilligung geladen und konfiguriert (src/lib/consent.js) -
+         bis dahin landen gtag()-Aufrufe nur im lokalen dataLayer, es geht nichts an Google. -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('consent', 'default', {
+            ad_storage: 'denied',
+            ad_user_data: 'denied',
+            ad_personalization: 'denied',
+            analytics_storage: 'denied'
+        });
+        gtag('js', new Date());
+    </script>
