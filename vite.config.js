@@ -40,6 +40,7 @@ export default defineConfig({
         lpPraxisreinigung: resolve(__dirname, 'lp/praxisreinigung/index.html'),
         lpTreppenhausreinigung: resolve(__dirname, 'lp/treppenhausreinigung/index.html'),
         lpBauendreinigung: resolve(__dirname, 'lp/bauendreinigung/index.html'),
+        lpGlasreinigung: resolve(__dirname, 'lp/glasreinigung/index.html'),
 
         // Rechtliches & Sonstiges
         impressum: resolve(__dirname, 'impressum/index.html'),

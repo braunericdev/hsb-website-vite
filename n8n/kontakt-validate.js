@@ -207,6 +207,7 @@ const ZIELGRUPPE_LABELS = {
     praxis: 'LP Praxis',
     'hv-weg': 'LP Hausverwaltung & WEG',
     bau: 'LP Bauendreinigung',
+    glas: 'LP Glasreinigung',
 };
 const kurz = (v) => v.slice(0, 200);
 const zielgruppe = kurz(field('zielgruppe'));
