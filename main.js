@@ -21,10 +21,9 @@ const CONVERSION_LABELS = {
     hausmeisterservice: 'AW-17931737581/6tevCOTT4vkcEO2zwuZC',
     leerstandsbetreuung: 'AW-17931737581/aMIXCK3F9_scEO2zwuZC',
     winterdienst: 'AW-17931737581/-gMlCMqr8vscEO2zwuZC',
-    // LP Fensterreinigung (/lp/fensterreinigung/, Kampagne "Search_Fensterreinigung"). Solange kein Label
-    // eingetragen ist, feuert dort keine Conversion.
-    // [BESTÄTIGEN: Label der Conversion-Aktion "Fensterreinigunganfrage senden" eintragen]
-    // fensterreinigung: 'AW-17931737581/LABEL',
+    // LP Fensterreinigung (/lp/fensterreinigung/, Kampagne "Search_Fensterreinigung"),
+    // Conversion-Aktion "Fensterreinigunganfrage senden"
+    fensterreinigung: 'AW-17931737581/mWq6CI2L5NYdEO2zwuZC',
 };
 const BEWERBUNG_CONVERSION_LABEL = 'AW-17931737581/Okr3CJPo4vkcEO2zwuZC';
 
