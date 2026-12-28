@@ -21,6 +21,9 @@ const CONVERSION_LABELS = {
     hausmeisterservice: 'AW-17931737581/6tevCOTT4vkcEO2zwuZC',
     leerstandsbetreuung: 'AW-17931737581/aMIXCK3F9_scEO2zwuZC',
     winterdienst: 'AW-17931737581/-gMlCMqr8vscEO2zwuZC',
+    // LP Fensterreinigung (/lp/fensterreinigung/, Kampagne "Search_Fensterreinigung"),
+    // Conversion-Aktion "Fensterreinigunganfrage senden"
+    fensterreinigung: 'AW-17931737581/mWq6CI2L5NYdEO2zwuZC',
 };
 const BEWERBUNG_CONVERSION_LABEL = 'AW-17931737581/Okr3CJPo4vkcEO2zwuZC';
 
@@ -251,7 +254,18 @@ const setupKontaktForm = () => {
                 zielUrl += "?dienstleistung=" + encodeURIComponent(selectFeld.value);
             }
             return zielUrl;
-        }, undefined, () => selectFeld ? CONVERSION_LABELS[selectFeld.value] : undefined);
+        }, (data) => {
+            // Optionale Zusatzfelder (nur LP Fensterreinigung sichtbar, siehe bottom-form.html): ausgefüllte
+            // Werte als Zeilen an die Nachricht hängen, die Felder selbst nicht mitschicken - so landen sie
+            // ohne Änderung am n8n-Workflow in der Anfrage-Mail.
+            const zeilen = [];
+            form.querySelectorAll('[data-lp-zusatz]').forEach((feld) => {
+                data.delete(feld.name);
+                const wert = feld.value.trim().slice(0, 100);
+                if (wert) zeilen.push(`${feld.dataset.lpZusatz}: ${wert}`);
+            });
+            if (zeilen.length) data.set('nachricht', `${data.get('nachricht') || ''}\n\n${zeilen.join('\n')}`);
+        }, () => selectFeld ? CONVERSION_LABELS[selectFeld.value] : undefined);
     });
 };
 

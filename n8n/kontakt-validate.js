@@ -25,6 +25,7 @@ const THEMA_LABELS = {
     rauchmelder: 'Rauchwarnmelder-Service',
     leerstandsbetreuung: 'Leerstandsbetreuung',
     entruempelung: 'Entrümpelung',
+    fensterreinigung: 'Fensterreinigung',
 };
 
 // Formulardaten landen 1:1 in der HTML-Mail (Anschriftblock, Nachricht) - ohne Escaping könnte
@@ -208,6 +209,7 @@ const ZIELGRUPPE_LABELS = {
     'hv-weg': 'LP Hausverwaltung & WEG',
     bau: 'LP Bauendreinigung',
     glas: 'LP Glasreinigung',
+    fensterreinigung: 'LP Fensterreinigung',
 };
 const kurz = (v) => v.slice(0, 200);
 const zielgruppe = kurz(field('zielgruppe'));
