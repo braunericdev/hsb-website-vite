@@ -9,7 +9,7 @@ Alle Bilder, die auf der Website erscheinen, liegen in **`public/bilder/`**. Onl
 
 - `startseite-hero.jpg`: großes Bild oben auf der Startseite
 - `winterdienst-einsatz-2.webp`: zweites Bild im Einsatz-Slider der Winterdienst-Seite
-- `lp-glasreinigung-hero.webp`: Hero der Landingpage `/lp/glasreinigung/`, dazu immer `…-hero-600.webp` fürs Handy
+- `lp-fensterreinigung-hero.webp`: Hero der Landingpage `/lp/fensterreinigung/`, dazu immer `…-hero-600.webp` fürs Handy
 
 ## Ein Bild austauschen
 
@@ -27,8 +27,8 @@ Umwandeln mit ffmpeg (Beispiele):
 ffmpeg -i neu.jpg -vf "scale='if(gte(iw,ih),min(1600,iw),-2)':'if(gte(iw,ih),-2,min(1600,ih))'" -c:v libwebp -q:v 80 public/bilder/winterdienst-einsatz-2.webp
 
 # Landingpage-Hero: 1200 px breit + 600-px-Variante
-ffmpeg -i neu.jpg -vf scale=1200:-2 -c:v libwebp -q:v 80 public/bilder/lp-glasreinigung-hero.webp
-ffmpeg -i neu.jpg -vf scale=600:-2  -c:v libwebp -q:v 80 public/bilder/lp-glasreinigung-hero-600.webp
+ffmpeg -i neu.jpg -vf scale=1200:-2 -c:v libwebp -q:v 80 public/bilder/lp-fensterreinigung-hero.webp
+ffmpeg -i neu.jpg -vf scale=600:-2  -c:v libwebp -q:v 80 public/bilder/lp-fensterreinigung-hero-600.webp
 ```
 
 ## Alle Bilder
@@ -52,7 +52,7 @@ ffmpeg -i neu.jpg -vf scale=600:-2  -c:v libwebp -q:v 80 public/bilder/lp-glasre
 | `lp-praxisreinigung-hero(-600).webp` | `/lp/praxisreinigung/` | 1200 × 654 + 600 px | |
 | `lp-treppenhausreinigung-hero(-600).webp` | `/lp/treppenhausreinigung/` | 1200 × 654 + 600 px | |
 | `lp-bauendreinigung-hero(-600).webp` | `/lp/bauendreinigung/` | 1200 × 654 + 600 px | |
-| `lp-glasreinigung-hero(-600).webp` | `/lp/glasreinigung/` | 1200 × 654 + 600 px | |
+| `lp-fensterreinigung-hero(-600).webp` | `/lp/fensterreinigung/` | 1024 × 768 + 600 px | Eigenes Foto, Original nur 1024 px breit (nicht hochskaliert) |
 
 Bei den Landingpages stehen Breite und Höhe zusätzlich im Code (`img_w`, `img_h` in `lp/<seite>/index.html`).
 Hat das neue Bild andere Maße, müssen diese beiden Werte angepasst werden, sonst verrutscht beim Laden die Seite.

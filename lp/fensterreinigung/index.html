@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fensterreinigung Koblenz &amp; Umgebung – innen &amp; außen | Braun Hausmeisterservice</title>
+    <meta name="description" content="Fenster innen und außen inklusive Rahmen reinigen lassen – für Privathaushalte, Läden und Büros in Koblenz, Neuwied und Umgebung. Festpreis vorab per Mail.">
+    <load src="src/components/lp/head.html" img="lp-fensterreinigung-hero" img_w="1024" />
+</head>
+
+<!-- data-zielgruppe: Herkunft in der Anfrage-Mail (n8n: "LP Fensterreinigung") und schaltet im Formular
+     die Zusatzfelder Gebäudeart/Anzahl Fenster frei (src/components/bottom-form.html) -->
+<body data-zielgruppe="fensterreinigung">
+    <load src="src/components/lp/header.html" />
+
+    <main>
+    <!-- Hero (Fenster-Variante von src/components/lp/hero.html): zwei CTAs, eigene Trust-Leiste, eigenes Foto.
+         data-lp-hero: main.js blendet die mobile Sticky-Leiste erst ein, wenn dieser Bereich verlassen ist. -->
+    <section data-lp-hero class="bg-gray-50 border-b border-gray-100">
+        <div class="container mx-auto px-4 py-8 md:py-14 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+        <div>
+            <h1 class="text-3xl md:text-5xl font-extrabold mb-4 md:mb-6 text-gray-900 leading-tight tracking-tighter">
+                Fenster reinigen lassen – <span class="text-[#8B4513]">innen &amp; außen, inklusive Rahmen</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-600 font-medium leading-relaxed mb-6 md:mb-8">Für Häuser, Wohnungen, Läden und Büros in Koblenz, Neuwied und Umgebung. Sie erhalten Ihren Festpreis vorab per Mail.</p>
+            <div class="flex flex-col sm:flex-row gap-3">
+                <a href="#angebot" class="pulse-cta flex sm:inline-flex items-center justify-center gap-2 w-full sm:w-auto bg-[#1F6F4A] text-white px-8 py-4 rounded-xl font-bold text-base md:text-lg uppercase tracking-wide shadow-lg hover:bg-[#164F35] active:scale-95 transition">
+                    Kostenlos anfragen <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="tel:+4917645861339" class="flex sm:inline-flex items-center justify-center gap-2 w-full sm:w-auto bg-white text-[#8B4513] border-2 border-[#8B4513] px-8 py-4 rounded-xl font-bold text-base md:text-lg uppercase tracking-wide hover:bg-[#8B4513]/5 active:scale-95 transition">
+                    <i class="fas fa-phone"></i> Anrufen
+                </a>
+            </div>
+            <!-- Trust-Leiste (Fenster-Variante von src/components/lp/trust.html). Google-Wert setzt main.js. -->
+            <ul class="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3 text-sm font-bold text-gray-700">
+                <li data-avg-badge class="invisible flex items-center gap-2 bg-white border border-gray-200 rounded-full px-3 py-1.5 shadow-sm">
+                    <i class="fab fa-google text-blue-500"></i>
+                    <span class="relative inline-block text-xs leading-none">
+                        <span class="text-gray-300 whitespace-nowrap"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
+                        <span data-avg-fill class="absolute inset-y-0 left-0 overflow-hidden whitespace-nowrap text-yellow-400" style="width:0%"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
+                    </span>
+                    <span><span data-avg-number class="inline-block min-w-[1.6em] text-right">–</span> / 5,0</span>
+                </li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-green-600"></i> Innen &amp; außen inkl. Rahmen</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-green-600"></i> Festpreis vorab</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-green-600"></i> Haushaltsnahe Dienstleistung (§&nbsp;35a EStG)</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-green-600"></i> Kein Aufwand für Sie</li>
+            </ul>
+        </div>
+        <picture class="block">
+            <source type="image/webp" srcset="/bilder/lp-fensterreinigung-hero-600.webp 600w, /bilder/lp-fensterreinigung-hero.webp 1024w" sizes="(min-width: 1024px) 50vw, 100vw">
+            <img src="/bilder/lp-fensterreinigung-hero.webp" width="1024" height="768" alt="Hauseingang mit sauberen Fenstern und Glastür" fetchpriority="high" class="w-full h-auto max-h-[28rem] object-cover rounded-2xl shadow-xl">
+        </picture>
+        </div>
+    </section>
+
+    <!-- Leistungsumfang -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <h2 class="text-2xl md:text-3xl font-bold text-center mb-3 tracking-tighter text-gray-900">Das ist bei Ihrer Fensterreinigung dabei</h2>
+            <p class="text-base md:text-lg text-gray-600 font-medium text-center max-w-2xl mx-auto mb-10">Klare Sicht, saubere Rahmen – und Sie müssen nichts vorbereiten.</p>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                <li class="flex gap-4 p-5 rounded-2xl border border-gray-200 bg-gray-50">
+                    <i class="fas fa-border-all text-xl text-[#8B4513] mt-1 w-6 text-center shrink-0"></i>
+                    <div><p class="font-bold text-gray-900">Glas innen und außen</p><p class="text-sm text-gray-600 font-medium mt-1">Immer inklusive Rahmen.</p></div>
+                </li>
+                <li class="flex gap-4 p-5 rounded-2xl border border-gray-200 bg-gray-50">
+                    <i class="fas fa-note-sticky text-xl text-[#8B4513] mt-1 w-6 text-center shrink-0"></i>
+                    <div><p class="font-bold text-gray-900">Beklebte Flächen</p><p class="text-sm text-gray-600 font-medium mt-1">Folien und Aufkleber wischen wir schonend mit ab – keine Klinge auf Folien.</p></div>
+                </li>
+                <li class="flex gap-4 p-5 rounded-2xl border border-gray-200 bg-gray-50">
+                    <i class="fas fa-door-open text-xl text-[#8B4513] mt-1 w-6 text-center shrink-0"></i>
+                    <div><p class="font-bold text-gray-900">Dachfenster, Balkon- und Terrassentüren</p><p class="text-sm text-gray-600 font-medium mt-1">Auch bodentiefe Fenster.</p></div>
+                </li>
+                <li class="flex gap-4 p-5 rounded-2xl border border-gray-200 bg-gray-50">
+                    <i class="fas fa-table-cells text-xl text-[#8B4513] mt-1 w-6 text-center shrink-0"></i>
+                    <div><p class="font-bold text-gray-900">Sprossenfenster</p><p class="text-sm text-gray-600 font-medium mt-1">Jedes Feld einzeln, bis in die Ecken.</p></div>
+                </li>
+                <li class="flex gap-4 p-5 rounded-2xl border border-gray-200 bg-gray-50">
+                    <i class="fas fa-box-open text-xl text-[#8B4513] mt-1 w-6 text-center shrink-0"></i>
+                    <div><p class="font-bold text-gray-900">Deko und Auslagen</p><p class="text-sm text-gray-600 font-medium mt-1">Was direkt am Fenster steht, räumen wir beiseite und stellen es danach zurück.</p></div>
+                </li>
+                <li class="flex gap-4 p-5 rounded-2xl border border-gray-200 bg-gray-50">
+                    <i class="fas fa-sun text-xl text-[#8B4513] mt-1 w-6 text-center shrink-0"></i>
+                    <div><p class="font-bold text-gray-900">Wintergärten</p><p class="text-sm text-gray-600 font-medium mt-1">Wieder klare Sicht und mehr Tageslicht.</p></div>
+                </li>
+            </ul>
+            <p class="mt-6 text-sm md:text-base text-gray-600 font-medium text-center"><i class="fas fa-circle-info text-[#8B4513] mr-1"></i> Nicht im Standard: Fensterfalze und Fensterbänke – auf Wunsch gegen Aufpreis.</p>
+        </div>
+    </section>
+
+    <!-- Für wen? -->
+    <section class="py-16 bg-gray-50 border-t border-gray-100">
+        <div class="container mx-auto px-4 max-w-5xl">
+            <h2 class="text-2xl md:text-3xl font-bold text-center mb-10 tracking-tighter text-gray-900">Für wen wir Fenster reinigen</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="p-6 rounded-2xl bg-white border border-gray-200">
+                    <i class="fas fa-house text-3xl text-[#8B4513] mb-4"></i>
+                    <h3 class="font-bold text-xl text-gray-900 mb-2">Für Ihr Zuhause</h3>
+                    <p class="text-gray-600 font-medium leading-relaxed">Haus, Wohnung, Wintergarten. Als haushaltsnahe Dienstleistung können Sie einen Teil der Kosten von der Steuer absetzen – mehr dazu in den häufigen Fragen.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-white border border-gray-200">
+                    <i class="fas fa-store text-3xl text-[#8B4513] mb-4"></i>
+                    <h3 class="font-bold text-xl text-gray-900 mb-2">Für Läden &amp; Büros</h3>
+                    <p class="text-gray-600 font-medium leading-relaxed">Schaufenster, Glaseingänge, Büroflächen – auch im festen Intervall.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <load src="src/components/lp/vorher-nachher.html" />
+
+    <!-- So entsteht der Preis (Fenster-Variante): bewusst ohne Zahlen (entschieden 28.12.2026, kein "ab"-Preis).
+         Falls später doch ein Preis: immer Bruttopreis (Preisangabenverordnung) und derselbe Wert wie in der Anzeige. -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4 max-w-5xl">
+            <h2 class="text-2xl md:text-3xl font-bold text-center mb-3 tracking-tighter text-gray-900">So entsteht Ihr Preis</h2>
+            <p class="text-base md:text-lg text-gray-600 font-medium text-center max-w-2xl mx-auto mb-10">
+                Nach einem kurzen Telefonat erhalten Sie einen Festpreis per Mail – er steht fest, bevor wir anfangen.
+            </p>
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+                <div class="p-5 rounded-2xl border border-gray-200 bg-gray-50 text-center">
+                    <i class="fas fa-ruler-combined text-2xl text-[#8B4513] mb-3"></i>
+                    <p class="font-bold text-gray-900">Anzahl &amp; Größe der Fenster</p>
+                </div>
+                <div class="p-5 rounded-2xl border border-gray-200 bg-gray-50 text-center">
+                    <i class="fas fa-table-cells text-2xl text-[#8B4513] mb-3"></i>
+                    <p class="font-bold text-gray-900">Sprossen</p>
+                </div>
+                <div class="p-5 rounded-2xl border border-gray-200 bg-gray-50 text-center">
+                    <i class="fas fa-droplet text-2xl text-[#8B4513] mb-3"></i>
+                    <p class="font-bold text-gray-900">Verschmutzung</p>
+                </div>
+                <div class="p-5 rounded-2xl border border-gray-200 bg-gray-50 text-center">
+                    <i class="fas fa-up-down text-2xl text-[#8B4513] mb-3"></i>
+                    <p class="font-bold text-gray-900">Erreichbarkeit</p>
+                </div>
+                <div class="p-5 rounded-2xl border border-gray-200 bg-gray-50 text-center col-span-2 md:col-span-1">
+                    <i class="fas fa-car text-2xl text-[#8B4513] mb-3"></i>
+                    <p class="font-bold text-gray-900">Anfahrt</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ablauf (Fenster-Variante, gleiche Gestaltung wie src/components/lp/ablauf.html) -->
+    <section class="py-16 bg-gray-50 border-t border-gray-100">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <h2 class="text-2xl md:text-3xl font-bold text-center mb-10 tracking-tighter text-gray-900">So läuft es ab</h2>
+            <ol class="grid grid-cols-1 md:grid-cols-5 gap-4">
+                <li class="flex md:flex-col items-start gap-4 p-5 bg-white rounded-2xl border border-gray-200">
+                    <span class="w-10 h-10 shrink-0 bg-[#8B4513] text-white rounded-full flex items-center justify-center font-bold">1</span>
+                    <div><p class="font-bold text-gray-900">Anfrage</p><p class="text-sm text-gray-600">Über das Formular oder per Anruf.</p></div>
+                </li>
+                <li class="flex md:flex-col items-start gap-4 p-5 bg-white rounded-2xl border border-gray-200">
+                    <span class="w-10 h-10 shrink-0 bg-[#8B4513] text-white rounded-full flex items-center justify-center font-bold">2</span>
+                    <div><p class="font-bold text-gray-900">Kurzes Telefonat</p><p class="text-sm text-gray-600">Wir klären Anzahl und Art Ihrer Fenster.</p></div>
+                </li>
+                <li class="flex md:flex-col items-start gap-4 p-5 bg-white rounded-2xl border border-gray-200">
+                    <span class="w-10 h-10 shrink-0 bg-[#8B4513] text-white rounded-full flex items-center justify-center font-bold">3</span>
+                    <div><p class="font-bold text-gray-900">Festpreis per Mail</p><p class="text-sm text-gray-600">Sie wissen vorher genau, was es kostet.</p></div>
+                </li>
+                <li class="flex md:flex-col items-start gap-4 p-5 bg-white rounded-2xl border border-gray-200">
+                    <span class="w-10 h-10 shrink-0 bg-[#8B4513] text-white rounded-full flex items-center justify-center font-bold">4</span>
+                    <div><p class="font-bold text-gray-900">Termin</p><p class="text-sm text-gray-600">Nach Ihrer Zusage vereinbaren wir einen Termin.</p></div>
+                </li>
+                <li class="flex md:flex-col items-start gap-4 p-5 bg-white rounded-2xl border border-gray-200">
+                    <span class="w-10 h-10 shrink-0 bg-[#8B4513] text-white rounded-full flex items-center justify-center font-bold">5</span>
+                    <div><p class="font-bold text-gray-900">Reinigung</p><p class="text-sm text-gray-600">Sie genießen wieder klare Sicht.</p></div>
+                </li>
+            </ol>
+            <p class="mt-6 text-sm md:text-base text-gray-600 font-medium text-center"><i class="fas fa-snowflake text-[#8B4513] mr-1"></i> Wir reinigen bei frostfreiem Wetter.</p>
+        </div>
+    </section>
+
+    <!-- Einzugsgebiet (Fenster-Variante von src/components/lp/einzugsgebiet.html, Ortsliste laut Masterprompt).
+         Urmitz bestätigt (28.12.2026). -->
+    <section class="py-14 bg-[#8B4513]/5 border-t border-b border-gray-100">
+        <div class="container mx-auto px-4 max-w-4xl text-center">
+            <h2 class="text-2xl md:text-3xl font-bold mb-3 text-gray-900 tracking-tighter">Arbeiten Sie auch bei mir?</h2>
+            <p class="text-base md:text-lg text-gray-600 font-medium mb-8">Wir sind für Sie im Einsatz in:</p>
+            <ul class="flex flex-wrap justify-center gap-2 md:gap-3 text-sm md:text-base font-bold text-[#8B4513]">
+                <li class="bg-white border border-[#8B4513]/15 rounded-full px-4 py-2 shadow-sm">Koblenz</li>
+                <li class="bg-white border border-[#8B4513]/15 rounded-full px-4 py-2 shadow-sm">Neuwied</li>
+                <li class="bg-white border border-[#8B4513]/15 rounded-full px-4 py-2 shadow-sm">Andernach</li>
+                <li class="bg-white border border-[#8B4513]/15 rounded-full px-4 py-2 shadow-sm">Mülheim-Kärlich</li>
+                <li class="bg-white border border-[#8B4513]/15 rounded-full px-4 py-2 shadow-sm">Lahnstein</li>
+                <li class="bg-white border border-[#8B4513]/15 rounded-full px-4 py-2 shadow-sm">Bendorf</li>
+                <li class="bg-white border border-[#8B4513]/15 rounded-full px-4 py-2 shadow-sm">Höhr-Grenzhausen</li>
+                <li class="bg-white border border-[#8B4513]/15 rounded-full px-4 py-2 shadow-sm">Vallendar</li>
+                <li class="bg-white border border-[#8B4513]/15 rounded-full px-4 py-2 shadow-sm">Weißenthurm</li>
+                <li class="bg-white border border-[#8B4513]/15 rounded-full px-4 py-2 shadow-sm">Urmitz</li>
+            </ul>
+            <p class="text-sm text-gray-500 font-medium mt-6">… und Umgebung. Ihr Ort ist nicht dabei? Fragen Sie einfach an.</p>
+        </div>
+    </section>
+
+    <load src="src/components/reviews.html" />
+    <!-- Sprungziel der CTAs (Hero, Sticky-Leiste). Zusatzfelder Gebäudeart/Anzahl Fenster blendet bottom-form.html
+         per body[data-zielgruppe=fensterreinigung] ein, main.js hängt sie an die Nachricht an. -->
+    <div id="angebot">
+        <load src="src/components/bottom-form.html" service="fensterreinigung" service_label="Fensterreinigung" heading="Fensterreinigung kostenlos anfragen" text="Sie erhalten Ihren Festpreis vorab per Mail." />
+    </div>
+
+    <section class="py-16 bg-white border-t border-gray-100">
+        <div class="container mx-auto px-4 max-w-3xl">
+            <h2 class="text-2xl md:text-3xl font-bold mb-8 text-center text-gray-900 tracking-tighter">Häufige Fragen zur Fensterreinigung</h2>
+            <div class="space-y-4 text-sm md:text-base">
+                <details class="group border border-gray-200 rounded-xl overflow-hidden bg-white">
+                    <summary class="flex justify-between items-center gap-4 p-5 cursor-pointer font-bold text-gray-800 select-none list-none">
+                        Reinigt ihr auch die Rahmen?
+                        <i class="fas fa-chevron-down text-[#8B4513] transition-transform duration-300 group-open:rotate-180"></i>
+                    </summary>
+                    <div class="p-5 bg-gray-50/50 border-t border-gray-200 text-gray-600 leading-relaxed">
+                        Ja, immer. Die Rahmen sind bei jeder Fensterreinigung dabei.
+                    </div>
+                </details>
+                <details class="group border border-gray-200 rounded-xl overflow-hidden bg-white">
+                    <summary class="flex justify-between items-center gap-4 p-5 cursor-pointer font-bold text-gray-800 select-none list-none">
+                        Sind Fensterbänke und Falze dabei?
+                        <i class="fas fa-chevron-down text-[#8B4513] transition-transform duration-300 group-open:rotate-180"></i>
+                    </summary>
+                    <div class="p-5 bg-gray-50/50 border-t border-gray-200 text-gray-600 leading-relaxed">
+                        Nicht im Standard. Auf Wunsch reinigen wir sie gegen Aufpreis mit – sagen Sie es uns einfach bei der Anfrage.
+                    </div>
+                </details>
+                <details class="group border border-gray-200 rounded-xl overflow-hidden bg-white">
+                    <summary class="flex justify-between items-center gap-4 p-5 cursor-pointer font-bold text-gray-800 select-none list-none">
+                        Kann ich die Kosten von der Steuer absetzen?
+                        <i class="fas fa-chevron-down text-[#8B4513] transition-transform duration-300 group-open:rotate-180"></i>
+                    </summary>
+                    <div class="p-5 bg-gray-50/50 border-t border-gray-200 text-gray-600 leading-relaxed">
+                        Fensterreinigung im Privathaushalt gilt als haushaltsnahe Dienstleistung (§&nbsp;35a EStG). Sie können 20&nbsp;% der Arbeits- und Fahrtkosten von der Steuer abziehen, höchstens 4.000&nbsp;€ im Jahr. Voraussetzung: eine Rechnung und die Zahlung per Überweisung. Das ersetzt keine Steuerberatung.
+                    </div>
+                </details>
+                <details class="group border border-gray-200 rounded-xl overflow-hidden bg-white">
+                    <summary class="flex justify-between items-center gap-4 p-5 cursor-pointer font-bold text-gray-800 select-none list-none">
+                        Putzt ihr auch im Winter?
+                        <i class="fas fa-chevron-down text-[#8B4513] transition-transform duration-300 group-open:rotate-180"></i>
+                    </summary>
+                    <div class="p-5 bg-gray-50/50 border-t border-gray-200 text-gray-600 leading-relaxed">
+                        Ja, bei frostfreiem Wetter.
+                    </div>
+                </details>
+                <details class="group border border-gray-200 rounded-xl overflow-hidden bg-white">
+                    <summary class="flex justify-between items-center gap-4 p-5 cursor-pointer font-bold text-gray-800 select-none list-none">
+                        Was ist mit Sprossenfenstern?
+                        <i class="fas fa-chevron-down text-[#8B4513] transition-transform duration-300 group-open:rotate-180"></i>
+                    </summary>
+                    <div class="p-5 bg-gray-50/50 border-t border-gray-200 text-gray-600 leading-relaxed">
+                        Die reinigen wir auch. Aufgesetzte Sprossen kosten etwas mehr, weil jedes Feld einzeln gereinigt wird.
+                    </div>
+                </details>
+                <details class="group border border-gray-200 rounded-xl overflow-hidden bg-white">
+                    <summary class="flex justify-between items-center gap-4 p-5 cursor-pointer font-bold text-gray-800 select-none list-none">
+                        Muss ich vorher etwas wegräumen?
+                        <i class="fas fa-chevron-down text-[#8B4513] transition-transform duration-300 group-open:rotate-180"></i>
+                    </summary>
+                    <div class="p-5 bg-gray-50/50 border-t border-gray-200 text-gray-600 leading-relaxed">
+                        Nein. Deko und Auslagen am Fenster räumen wir selbst beiseite und stellen sie danach wieder zurück.
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <load src="src/components/lp/footer.html" />
+    <load src="src/components/lp/sticky-leiste.html" />
+
+    <script type="module" src="/main.js"></script>
+</body>
+
+</html>
