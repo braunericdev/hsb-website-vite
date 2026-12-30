@@ -91,10 +91,20 @@ const setupHeroSlider = () => {
             dot.classList.toggle('bg-white/50', i !== currentSlide);
         });
     };
-    if (prevBtn) prevBtn.addEventListener('click', () => showSlide(currentSlide - 1));
-    if (nextBtn) nextBtn.addEventListener('click', () => showSlide(currentSlide + 1));
-    dots.forEach((dot, index) => dot.addEventListener('click', () => showSlide(index)));
-    setInterval(() => showSlide(currentSlide + 1), 5000);
+    // Automatischer Wechsel alle 5 s; nach einem manuellen Klick beginnt die Zeit von vorn
+    let timer;
+    const startTimer = () => {
+        clearInterval(timer);
+        timer = setInterval(() => showSlide(currentSlide + 1), 5000);
+    };
+    const showManually = (index) => {
+        showSlide(index);
+        startTimer();
+    };
+    if (prevBtn) prevBtn.addEventListener('click', () => showManually(currentSlide - 1));
+    if (nextBtn) nextBtn.addEventListener('click', () => showManually(currentSlide + 1));
+    dots.forEach((dot, index) => dot.addEventListener('click', () => showManually(index)));
+    startTimer();
 };
 
 // 3. Navigation Intelligenz (Die Lösung für das Styling & Parameter)
