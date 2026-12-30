@@ -24,6 +24,8 @@ const CONVERSION_LABELS = {
     // LP Fensterreinigung (/lp/fensterreinigung/, Kampagne "Search_Fensterreinigung"),
     // Conversion-Aktion "Fensterreinigunganfrage senden"
     fensterreinigung: 'AW-17931737581/mWq6CI2L5NYdEO2zwuZC',
+    // Conversion-Aktion "Rauchmelderanfrage senden"
+    rauchmelder: 'AW-17931737581/CsjTCNKbk8wdEO2zwuZC',
 };
 const BEWERBUNG_CONVERSION_LABEL = 'AW-17931737581/Okr3CJPo4vkcEO2zwuZC';
 
