@@ -36,6 +36,14 @@
   }
 }
 
+/* Landingpages am Desktop: Sprungziele (#angebot) landen unter dem festen Header (lp/header.html,
+   h-16 plus 1 px Rahmen), nicht dahinter */
+@media (min-width: 64rem) {
+  html:has([data-lp-header]) {
+    scroll-padding-top: calc(4rem + 1px);
+  }
+}
+
 /* Navigation Active Styling */
 @layer components {
   /* Desktop Navigation - Aktiver Link */
