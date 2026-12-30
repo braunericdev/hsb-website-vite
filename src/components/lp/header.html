@@ -1,6 +1,8 @@
-<!-- Minimal-Header der Landingpages: Logo (verlinkt auf die Startseite) und Telefonnummer, keine Navigation -->
-<header class="bg-white border-b border-gray-100">
-    <div class="container mx-auto px-4 h-16 md:h-20 flex items-center justify-between gap-4">
+<!-- Minimal-Header der Landingpages: Logo (verlinkt auf die Startseite) und Telefonnummer, keine Navigation.
+     Ab 1024 px bleibt er beim Scrollen oben stehen und zeigt zusätzlich den Button zum Formular (Sprungabstand
+     dazu: scroll-padding-top in style.css). Darunter scrollt er mit, dort übernimmt lp/sticky-leiste.html. -->
+<header data-lp-header class="bg-white border-b border-gray-100 lg:sticky lg:top-0 lg:z-50">
+    <div class="container mx-auto px-4 h-16 md:h-20 lg:h-16 flex items-center justify-between gap-4">
         <a href="https://www.hausmeisterservice-braun.de/" class="flex items-center space-x-3" aria-label="Braun Hausmeisterservice – zur Startseite">
             <div class="w-1.5 h-10 bg-[#8B4513] rounded-sm"></div>
             <div class="flex flex-col">
@@ -8,9 +10,14 @@
                 <span class="text-xs text-gray-500 font-medium tracking-wide">Hausmeisterservice</span>
             </div>
         </a>
-        <a href="tel:+4917645861339" class="flex items-center gap-2 font-bold text-[#8B4513] hover:underline">
-            <i class="fas fa-phone"></i>
-            <span class="text-sm sm:text-base whitespace-nowrap">+49 176 45861339</span>
-        </a>
+        <div class="flex items-center gap-6">
+            <a href="tel:+4917645861339" class="flex items-center gap-2 font-bold text-[#8B4513] hover:underline">
+                <i class="fas fa-phone"></i>
+                <span class="text-sm sm:text-base whitespace-nowrap">+49 176 45861339</span>
+            </a>
+            <a href="#angebot" class="hidden lg:inline-flex items-center justify-center bg-[#1F6F4A] text-white px-5 py-2.5 rounded-xl font-bold hover:bg-[#164F35] transition shadow-lg uppercase tracking-widest text-sm whitespace-nowrap active:scale-95">
+                Kostenlos anfragen
+            </a>
+        </div>
     </div>
 </header>
