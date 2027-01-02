@@ -60,7 +60,7 @@ Umsatzranking-Quelle: datenmarkt.de (aktuellste verfügbare Zusammenstellung, Ba
 - **Bewegtbild zur Markengeschichte** bei mehreren im Einsatz (Imagefilm/Erklärvideo)
 
 ### 3.2 Direkt für euch übertragbar (2-Personen-GbR)
-- "Ein Ansprechpartner, alles aus einer Hand" – bei euch **glaubwürdiger** als bei den Konzernen, weil buchstäblich wahr (Eric und Dennis persönlich, keine Warteschleife)
+- "Ein Ansprechpartner, alles aus einer Hand" – bei euch **glaubwürdiger** als bei den Konzernen, weil buchstäblich wahr (keine Warteschleife)
 - Brüder-/Familien-Narrativ – ehrliches Pendant zum "3. Generation"-Trick der Großen, bei euch ohne Marketing-Verrenkung
 - Benefit-Wort pro Leistung statt Stichwortliste, z. B. "Gartenpflege → gepflegte Außenwirkung fürs Objekt", "Winterdienst → Haftungssicherheit für die Eigentümer"
 - B2B-Testimonials von echten Auftraggebern (Hausverwaltungen/WEGs) statt nur Sternebewertungen – habt ihr mit 4 Stimmen schon im Ansatz, gezielt ausbauen

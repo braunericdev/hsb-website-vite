@@ -150,6 +150,28 @@
                             <input id="anzahl-fenster-bottom" type="number" name="anzahl_fenster" data-lp-zusatz="Ungefähre Anzahl Fenster" min="1" max="999" inputmode="numeric" placeholder="Ungefähre Anzahl Fenster (optional)" class="w-full p-2.5 md:p-3.5 border border-gray-300 rounded-xl focus:border-[#8B4513] focus:ring-2 focus:ring-[#8B4513]/20 outline-none transition bg-white font-medium text-sm md:text-base text-gray-900">
                         </div>
                     </div>
+                    <!-- Ebenso: Zusatzfelder nur auf der LP Heckenrückschnitt -->
+                    <div class="hidden [body[data-zielgruppe=heckenrueckschnitt]_&]:grid grid-cols-1 sm:grid-cols-2 gap-2 md:gap-3">
+                        <div class="space-y-0.5 md:space-y-1">
+                            <label for="schnittart-bottom" class="sr-only">Schnittart (optional)</label>
+                            <!-- Leere Auswahl in der Platzhalterfarbe der Textfelder (Tailwind: Textfarbe mit 50 % Deckkraft) -->
+                            <div class="relative">
+                                <select id="schnittart-bottom" name="schnittart" data-lp-zusatz="Gewünschter Schnitt" class="w-full p-2.5 pr-8 md:p-3.5 md:pr-8 text-ellipsis border border-gray-300 rounded-xl focus:border-[#8B4513] focus:ring-2 focus:ring-[#8B4513]/20 outline-none transition bg-white appearance-none cursor-pointer font-medium text-sm md:text-base text-gray-900 has-[option[value='']:checked]:text-gray-900/50 [&>option]:text-gray-900">
+                                    <option value="">Schnittart (optional)</option>
+                                    <option>Starker Rückschnitt</option>
+                                    <option>Formschnitt</option>
+                                    <option>Weiß ich noch nicht</option>
+                                </select>
+                                <div class="absolute inset-y-0 right-0 flex items-center px-3 pointer-events-none text-gray-500">
+                                    <i class="fas fa-chevron-down text-xs"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="space-y-0.5 md:space-y-1">
+                            <label for="heckenlaenge-bottom" class="sr-only">Länge in m (optional)</label>
+                            <input id="heckenlaenge-bottom" type="number" name="heckenlaenge" data-lp-zusatz="Ungefähre Heckenlänge in Metern" min="1" max="999" inputmode="numeric" placeholder="Länge in m (optional)" class="w-full p-2.5 md:p-3.5 border border-gray-300 rounded-xl focus:border-[#8B4513] focus:ring-2 focus:ring-[#8B4513]/20 outline-none transition bg-white font-medium text-sm md:text-base text-gray-900">
+                        </div>
+                    </div>
 
                     <div class="space-y-0.5 md:space-y-1">
                         <label class="sr-only text-xs font-bold text-gray-500 uppercase tracking-wider ml-1">Ihre Nachricht</label>
