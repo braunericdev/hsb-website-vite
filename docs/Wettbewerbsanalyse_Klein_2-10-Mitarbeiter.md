@@ -71,7 +71,7 @@ Vier davon (1–4) sind eure direkten regionalen Konkurrenten (Koblenz/Neuwied-R
 ## 5. Was das für eure Website-Strategie konkret ändert
 Die "Wettbewerbsanalyse Top 10" hatte bereits empfohlen, Konzern-Elemente wie Zertifikate und Mitarbeiterzahlen NICHT zu kopieren (Abschnitt 3.3 dort) – diese Analyse bestätigt das aus der anderen Richtung: Eure echte Konkurrenz macht es genau andersherum und ist damit erfolgreich. Zusätzlich, was aus dem Top-10-Vergleich allein nicht sichtbar war:
 
-- **Anti-Callcenter-Positionierung explizit machen:** "Kein Callcenter, direkter Draht zu Eric und Dennis" ist eine Formulierung, die eure echte Konkurrenz aktiv nutzt und die bei euch zu 100% stimmt
+- **Anti-Callcenter-Positionierung explizit machen:** "Kein Callcenter, ein fester Ansprechpartner" ist eine Formulierung, die eure echte Konkurrenz aktiv nutzt und die bei euch zu 100% stimmt
 - **Video-Dokumentation eurer Arbeit** ist ein Hebel, den ihr im Playbook bisher nur als "Vorher/Nachher-Foto" hattet – Tairovic zeigt, dass auch kurze Handyvideos der eigenen Arbeit (Rasenmähen, Kehren, Fensterputzen) einen sichtbaren Unterschied machen und mit eurem Aufwand machbar sind
 - **Preistransparenz als Option prüfen:** Die-Zwei-Brüder-Modell (gestaffelte Pakete mit Preis) ist ein ernsthafter Diskussionspunkt für Punkt 2.3 im Website-Audit (dort ging es nur um "keine Blackbox", ohne Preise wirklich zu zeigen) – bei eurer überschaubaren Leistungstiefe könnte ein Paket-Modell (z. B. für Hausverwaltungen/WEGs) tatsächlich funktionieren, das bei einem Konzern mit hunderten Leistungsvarianten nicht ginge
 

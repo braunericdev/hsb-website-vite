@@ -57,7 +57,7 @@ Begründung Farbwahl: Grün statt Blau, weil Gartenpflege eine der Kernleistunge
 
 ### 2. Hero
 - H1 (genau einer, konkret): Beispiel „Zuverlässiger Hausmeisterservice für Haus, Garten & Objekt – Bendorf und Umgebung"
-- Sub-Headline: Ein-Ansprechpartner-Versprechen mit expliziter Anti-Callcenter-Botschaft, z. B. „Kein Callcenter, kein Vertreter – ein Anruf bei Eric oder Dennis Braun persönlich, die sich um Ihr Objekt kümmern." Begründung: Erdan Glas- und Gebäudereinigung (Koblenz/Neuwied, siehe Wettbewerbsanalyse Kleine Gebäudereiniger) nutzt exakt diese Positionierung erfolgreich, und sie ist bei einer 2-Personen-GbR wörtlich wahr
+- Sub-Headline: Ein-Ansprechpartner-Versprechen mit expliziter Anti-Callcenter-Botschaft, z. B. „Kein Callcenter, kein Vertreter – ein fester Ansprechpartner für Ihr Objekt." **Vorgabe Eric (02.01.2027):** Nicht mit „Eric & Dennis persönlich“ oder ähnlichen Sprüchen mit den Inhabernamen werben. Begründung: Erdan Glas- und Gebäudereinigung (Koblenz/Neuwied, siehe Wettbewerbsanalyse Kleine Gebäudereiniger) nutzt exakt diese Positionierung erfolgreich, und sie ist bei einer 2-Personen-GbR wörtlich wahr
 - EIN primärer CTA-Button (`color-accent`): „Kostenloses Angebot anfordern"
 - Hero-Bild: echtes Foto von Eric/Dennis bei der Arbeit, kein Stockfoto (Audit 1.4/3.1)
 - **Kein** paralleles Rabatt-/Bonus-Angebot in der Hero-Sektion (Audit 2.3)
@@ -65,7 +65,7 @@ Begründung Farbwahl: Grün statt Blau, weil Gartenpflege eine der Kernleistunge
 ### 3. Vertrauens-Leiste (direkt unter Hero)
 3–4 Fakten nebeneinander, Icon + Kurztext, echte Zahlen:
 
-- „Kein Callcenter – direkter Draht zu Eric & Dennis" (ersetzt die vorherige, schwächere Formulierung „Persönlich vor Ort" – siehe Wettbewerbsanalyse Kleine Gebäudereiniger, Abschnitt 2: das ist die Formulierung, die eure echte Konkurrenz aktiv und erfolgreich nutzt)
+- „Kein Callcenter – ein fester Ansprechpartner" (ersetzt die vorherige, schwächere Formulierung „Persönlich vor Ort" – siehe Wettbewerbsanalyse Kleine Gebäudereiniger, Abschnitt 2: das ist die Formulierung, die eure echte Konkurrenz aktiv und erfolgreich nutzt)
 - „Festpreis vor Arbeitsbeginn"
 - „Antwort innerhalb von 24h" (schließt Audit-Lücke 2.1)
 - „[X] Jahre am Markt" bzw. Gründungsjahr
