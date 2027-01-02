@@ -41,6 +41,7 @@ export default defineConfig({
         lpTreppenhausreinigung: resolve(__dirname, 'lp/treppenhausreinigung/index.html'),
         lpBauendreinigung: resolve(__dirname, 'lp/bauendreinigung/index.html'),
         lpFensterreinigung: resolve(__dirname, 'lp/fensterreinigung/index.html'),
+        lpHeckenrueckschnitt: resolve(__dirname, 'lp/heckenrueckschnitt/index.html'),
 
         // Rechtliches & Sonstiges
         impressum: resolve(__dirname, 'impressum/index.html'),

@@ -45,7 +45,7 @@ Identisch zur Startseite (siehe „Design-Anleitung Startseite" – Abschnitt De
   - Beispiel für Winterdienst: „Winterdienst in Bendorf – zuverlässig geräumt, bevor Sie aus dem Haus gehen"
 - Sub-Headline: konkretes Leistungsversprechen + Festpreis-Hinweis
 - EIN CTA-Button direkt im Hero, sichtbar ohne Scrollen: „Jetzt kostenloses Angebot anfordern"
-- Trust-Mini-Bar direkt unter dem CTA: Sterne-Bewertung (sobald vorhanden) + „Festpreis" + „Seit [Jahr]" + „Kein Callcenter – direkter Draht zu Eric & Dennis"
+- Trust-Mini-Bar direkt unter dem CTA: Sterne-Bewertung (sobald vorhanden) + „Festpreis" + „Seit [Jahr]" + „Antwort innerhalb von 24 h". **Vorgabe Eric (02.01.2027):** Nicht mit „Eric & Dennis persönlich“ oder ähnlichen Sprüchen mit den Inhabernamen werben.
   - Begründung: Erdan Glas- und Gebäudereinigung (Koblenz/Neuwied, siehe Wettbewerbsanalyse Kleine Gebäudereiniger) stellt genau diesen Punkt heraus, weil er bei einer 2-Personen-GbR wörtlich wahr ist und sich auf einer Ads-Landingpage genauso knapp unterbringen lässt wie „Festpreis" – kein zusätzlicher Platzbedarf, aber ein Differenzierungspunkt gegenüber Konzern-Wettbewerbern mit Zentrale/Hotline
 - Hero-Bild: echtes Foto DIESER Leistung (kein generisches Team-/Stockfoto – Audit 3.1 gilt hier doppelt, weil die Landingpage die Kaufentscheidung direkt beeinflusst)
 
